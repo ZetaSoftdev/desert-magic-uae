@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desert Magic UAE | Classic Scenic Heritage Concept</title>
+  <meta name="description" content="Desert Magic UAE classic scenic heritage experience: detailed Dubai evening desert safaris with falconry, camel trails, sunset ridges, and lantern camp hospitality.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2323140C'/%3E%3Ccircle cx='32' cy='28' r='13' fill='%23E39A44'/%3E%3Cpath d='M0 44 Q20 34 38 43 T64 39 L64 64 L0 64Z' fill='%239B3C1A'/%3E%3Cpath d='M0 52 Q28 45 64 51 L64 64 L0 64Z' fill='%2323140C'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --sky-deep: #1E0F29;
+      --sky-plum: #3E1C44;
+      --ember-rich: #9B3C1A;
+      --ember-warm: #CC5C23;
+      --sun-brass: #E39A44;
+      --gold-leaf: #F0C173;
+      --cream-parchment: #F8EFE2;
+      --cream-card: #EFE0CA;
+      --cream-line: #D4B995;
+
+      --espresso-dark: #1E110A;
+      --espresso-mid: #321C11;
+      --espresso-ink: #24130B;
+      --espresso-muted: #5C3E2D;
+
+      --ink-light: #FDF6EB;
+      --ink-light-muted: #E6CEB3;
+
+      --wa-bg: #117A41;
+      --wa-hover: #0B5E31;
+
+      --font-serif: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --max-w: 1180px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--cream-parchment);
+      color: var(--espresso-ink);
+      line-height: 1.65;
+      overflow-x: clip;
+    }
+
+    svg {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    :where(a, button):focus-visible {
+      outline: 3px solid var(--sun-brass);
+      outline-offset: 3px;
+    }
+
+    .container {
+      inline-size: min(100% - 2rem, var(--max-w));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100%;
+      inset-inline-start: 1rem;
+      z-index: 200;
+      padding: 0.7rem 1.1rem;
+      background: var(--gold-leaf);
+      color: var(--espresso-dark);
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+    }
+
+    .skip-link:focus {
+      inset-block-start: 1rem;
+    }
+
+    /* ========================================================================
+       CLASSIC HEADER WITH CREST
+       ======================================================================== */
+    .site-header {
+      background: var(--espresso-dark);
+      color: var(--ink-light);
+      border-block-end: 2px solid rgba(227, 154, 68, 0.35);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+      min-block-size: 76px;
+      padding-block: 0.5rem;
+    }
+
+    .crest-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .crest-mark {
+      inline-size: 42px;
+      block-size: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(240, 193, 115, 0.55);
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle, rgba(204, 92, 35, 0.35) 0%, rgba(30, 15, 41, 0.9) 100%);
+      color: var(--gold-leaf);
+      flex-shrink: 0;
+    }
+
+    .crest-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.06;
+    }
+
+    .crest-name {
+      font-family: var(--font-serif);
+      font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.7rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold-leaf);
+    }
+
+    .crest-sub {
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-light-muted);
+      margin-block-start: 0.16rem;
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: none;
+      align-items: center;
+      gap: 1.4rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-light-muted);
+    }
+
+    .nav-links a {
+      padding-block: 0.35rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-leaf);
+    }
+
+    @media (min-width: 820px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .ig-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-block-size: 44px;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid rgba(240, 193, 115, 0.45);
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      color: var(--gold-leaf);
+      background: rgba(62, 28, 68, 0.42);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .ig-pill:hover {
+      border-color: var(--gold-leaf);
+      background: rgba(155, 60, 26, 0.35);
+    }
+
+    /* ========================================================================
+       TYPOGRAPHY & BUTTONS
+       ======================================================================== */
+    h1,
+    h2,
+    h3 {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      line-height: 1.08;
+      margin: 0;
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ember-rich);
+      margin-block-end: 0.7rem;
+    }
+
+    .eyebrow--light {
+      color: var(--gold-leaf);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-block-size: 50px;
+      padding: 0.8rem 1.55rem;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+    }
+
+    .btn-brass {
+      background: linear-gradient(135deg, var(--gold-leaf) 0%, var(--sun-brass) 100%);
+      color: var(--espresso-dark);
+      box-shadow: 0 10px 26px rgba(30, 17, 10, 0.35);
+    }
+
+    .btn-mahogany {
+      background: var(--espresso-dark);
+      color: var(--gold-leaf);
+      border: 1px solid rgba(227, 154, 68, 0.45);
+    }
+
+    .btn-mahogany:hover {
+      background: var(--espresso-mid);
+      border-color: var(--gold-leaf);
+    }
+
+    .btn-ghost-light {
+      border: 1px solid rgba(253, 246, 235, 0.45);
+      color: var(--ink-light);
+      background: rgba(30, 17, 10, 0.48);
+    }
+
+    /* ========================================================================
+       1. PANORAMIC SCENIC HERO (STARS, SETTING SUN, PALMS, TENT, CAMELS, FALCONER)
+       ======================================================================== */
+    .scenic-hero {
+      position: relative;
+      isolation: isolate;
+      color: var(--ink-light);
+      padding-block: clamp(3.25rem, 6.5vw, 5rem) clamp(11.5rem, 19vw, 16rem);
+      background:
+        radial-gradient(circle at 22% 20%, rgba(240, 193, 115, 0.14) 1px, transparent 1.5px) 0 0 / 72px 72px,
+        radial-gradient(circle at 75% 15%, rgba(253, 246, 235, 0.16) 1px, transparent 1.5px) 24px 18px / 96px 96px,
+        radial-gradient(circle at 50% 66%, rgba(240, 193, 115, 0.42) 0%, rgba(204, 92, 35, 0.25) 28%, transparent 56%),
+        linear-gradient(180deg, var(--sky-deep) 0%, var(--sky-plum) 32%, var(--ember-rich) 66%, var(--ember-warm) 86%, var(--sun-brass) 100%);
+      overflow: hidden;
+    }
+
+    .scenic-sun {
+      position: absolute;
+      inset-inline-start: 50%;
+      inset-block-end: clamp(7.5rem, 13vw, 11.5rem);
+      transform: translateX(-50%);
+      inline-size: clamp(104px, 15vw, 168px);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: radial-gradient(circle, #FFF6DC 0%, #F4CA7F 48%, #DE8233 88%, transparent 100%);
+      box-shadow: 0 0 80px 24px rgba(240, 193, 115, 0.32);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .scenic-panorama {
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: -2px;
+      inline-size: 100%;
+      block-size: clamp(185px, 26vw, 275px);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .scenic-panorama svg {
+      inline-size: 100%;
+      block-size: 100%;
+    }
+
+    .hero-center-frame {
+      position: relative;
+      z-index: 4;
+      max-inline-size: 46rem;
+      margin-inline: auto;
+      text-align: center;
+      padding: clamp(1.5rem, 4vw, 2.5rem);
+      background: rgba(30, 17, 10, 0.56);
+      border: 1px solid rgba(240, 193, 115, 0.35);
+      border-radius: var(--radius-md);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 24px 64px rgba(18, 9, 14, 0.45);
+    }
+
+    .hero-h1 {
+      font-size: clamp(2.35rem, 1.5rem + 3.4vw, 4.35rem);
+      color: var(--ink-light);
+    }
+
+    .hero-h1 em {
+      display: block;
+      font-style: italic;
+      font-weight: 500;
+      color: var(--gold-leaf);
+      margin-block-start: 0.2rem;
+    }
+
+    .hero-lead {
+      margin-block-start: 1.1rem;
+      margin-inline: auto;
+      max-inline-size: 48ch;
+      font-size: clamp(0.98rem, 0.94rem + 0.2vw, 1.08rem);
+      color: var(--ink-light-muted);
+    }
+
+    .hero-cta-pair {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      margin-block-start: 1.75rem;
+      margin-inline: auto;
+    }
+
+    @media (min-width: 520px) {
+      .hero-cta-pair {
+        inline-size: fit-content;
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: 1fr;
+      }
+    }
+
+    .hero-cta-pair .btn {
+      inline-size: 100%;
+    }
+
+    /* Fact Ribbon Under Hero */
+    .heritage-ribbon {
+      background: var(--espresso-dark);
+      color: var(--ink-light);
+      border-block: 1px solid rgba(227, 154, 68, 0.3);
+    }
+
+    .ribbon-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 620px) {
+      .ribbon-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 960px) {
+      .ribbon-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .ribbon-cell {
+      padding: 1.1rem 1rem;
+      border-block-end: 1px solid rgba(240, 193, 115, 0.12);
+    }
+
+    @media (min-width: 960px) {
+      .ribbon-cell {
+        border-block-end: 0;
+        border-inline-end: 1px solid rgba(240, 193, 115, 0.12);
+      }
+
+      .ribbon-cell:last-child {
+        border-inline-end: 0;
+      }
+    }
+
+    .ribbon-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-leaf);
+    }
+
+    .ribbon-val {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-block-start: 0.15rem;
+      color: var(--ink-light);
+    }
+
+    /* ========================================================================
+       2. CHOOSE YOUR SAFARI (CLASSIC DOUBLE-FRAMED CARDS + GRAPHIC SCENES)
+       ======================================================================== */
+    .section {
+      padding-block: clamp(4rem, 7.5vw, 6.25rem);
+    }
+
+    .section--parchment {
+      background: var(--cream-parchment);
+      color: var(--espresso-ink);
+    }
+
+    .section--mahogany {
+      background: linear-gradient(180deg, var(--espresso-dark) 0%, var(--espresso-mid) 100%);
+      color: var(--ink-light);
+    }
+
+    .section-head {
+      max-inline-size: 62ch;
+      margin-block-end: clamp(2.25rem, 4.5vw, 3.25rem);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 1.45rem + 2.2vw, 3.15rem);
+    }
+
+    .section-desc {
+      margin-block-start: 0.75rem;
+      color: var(--espresso-muted);
+    }
+
+    .section--mahogany .section-desc {
+      color: var(--ink-light-muted);
+    }
+
+    .classic-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-auto-rows: auto;
+      gap: 1.65rem;
+    }
+
+    .classic-card {
+      display: grid;
+      grid-row: span 4;
+      grid-template-rows: auto auto 1fr auto;
+      grid-template-rows: subgrid;
+      gap: 0;
+      background: var(--cream-card);
+      border: 1px solid var(--cream-line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 14px 36px rgba(36, 19, 11, 0.08);
+    }
+
+    .classic-art {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      padding: 0.9rem;
+      border-block-end: 2px solid var(--cream-line);
+    }
+
+    .classic-art--group {
+      background:
+        radial-gradient(circle at 75% 32%, rgba(255, 232, 180, 0.65) 0%, rgba(204, 92, 35, 0.25) 35%, transparent 65%),
+        linear-gradient(180deg, #271333 0%, #86331D 62%, #23140C 100%);
+    }
+
+    .classic-art--private {
+      background:
+        radial-gradient(circle at 28% 35%, rgba(255, 224, 166, 0.52) 0%, rgba(155, 60, 26, 0.3) 38%, transparent 68%),
+        linear-gradient(180deg, #1E0F29 0%, #9E421D 60%, #23140C 100%);
+    }
+
+    .classic-art--sunset {
+      background:
+        radial-gradient(circle at 50% 42%, rgba(255, 240, 198, 0.72) 0%, rgba(227, 154, 68, 0.34) 32%, transparent 64%),
+        linear-gradient(180deg, #351640 0%, #B74B20 60%, #23140C 100%);
+    }
+
+    .classic-art svg {
+      position: absolute;
+      inset: 0;
+      inline-size: 100%;
+      block-size: 100%;
+      pointer-events: none;
+    }
+
+    .slot-chip {
+      position: relative;
+      z-index: 2;
+      padding: 0.32rem 0.65rem;
+      border: 1px dashed rgba(240, 193, 115, 0.62);
+      border-radius: var(--radius-sm);
+      background: rgba(30, 15, 41, 0.78);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+    }
+
+    .classic-card-head {
+      padding: 1.35rem 1.35rem 0.5rem;
+    }
+
+    .classic-card-title {
+      font-size: 1.8rem;
+      color: var(--espresso-ink);
+    }
+
+    .classic-card-body {
+      padding: 0 1.35rem 1.25rem;
+      font-size: 0.94rem;
+      color: var(--espresso-muted);
+    }
+
+    .includes-heading {
+      margin: 1rem 0 0.55rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--espresso-ink);
+    }
+
+    .includes-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.4rem;
+      font-size: 0.875rem;
+      color: var(--espresso-ink);
+    }
+
+    .includes-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .includes-list svg {
+      color: var(--ember-rich);
+      flex-shrink: 0;
+    }
+
+    .classic-card-footer {
+      padding: 0 1.35rem 1.35rem;
+    }
+
+    .classic-card-footer .btn {
+      inline-size: 100%;
+    }
+
+    /* ========================================================================
+       3. DETAILED ILLUSTRATED EXPERIENCE ITINERARY
+       ======================================================================== */
+    .itinerary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .itinerary-card {
+      padding: 1.5rem;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(240, 193, 115, 0.24);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .medallion {
+      inline-size: 56px;
+      block-size: 56px;
+      border-radius: 50%;
+      border: 1px solid rgba(240, 193, 115, 0.45);
+      background: radial-gradient(circle, rgba(204, 92, 35, 0.32) 0%, rgba(30, 15, 41, 0.9) 100%);
+      display: grid;
+      place-items: center;
+      color: var(--gold-leaf);
+    }
+
+    .itinerary-step {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-leaf);
+    }
+
+    .itinerary-title {
+      font-size: 1.55rem;
+      color: var(--ink-light);
+    }
+
+    .itinerary-text {
+      font-size: 0.92rem;
+      color: var(--ink-light-muted);
+    }
+
+    .gallery-placeholders {
+      margin-block-start: 2.25rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery-slot {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(240, 193, 115, 0.35);
+      padding: 1.25rem;
+      display: flex;
+      align-items: flex-end;
+      background:
+        radial-gradient(circle at 72% 35%, rgba(255, 232, 180, 0.5) 0%, rgba(204, 92, 35, 0.26) 35%, transparent 65%),
+        linear-gradient(175deg, #281235 0%, #9B3C1A 60%, #1E110A 100%);
+    }
+
+    .gallery-slot--camp {
+      background:
+        radial-gradient(circle at 30% 35%, rgba(240, 193, 115, 0.38) 0%, transparent 55%),
+        linear-gradient(175deg, #160A1D 0%, #4E2244 55%, #1E110A 100%);
+    }
+
+    .gallery-slot svg {
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0;
+      inline-size: 100%;
+      block-size: 62%;
+      pointer-events: none;
+    }
+
+    .gallery-slot-label {
+      position: relative;
+      z-index: 2;
+      padding: 0.75rem 1rem;
+      border: 1px dashed rgba(240, 193, 115, 0.55);
+      border-radius: var(--radius-sm);
+      background: rgba(30, 15, 41, 0.78);
+      inline-size: 100%;
+    }
+
+    .gallery-slot-label strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: var(--ink-light);
+    }
+
+    .gallery-slot-label span {
+      font-size: 0.78rem;
+      color: var(--ink-light-muted);
+    }
+
+    /* ========================================================================
+       4. FINAL CTA: PEAK SEASON DETAILS + RESERVE YOUR DATE
+       ======================================================================== */
+    .peak-wrap {
+      display: grid;
+      gap: 2rem;
+      align-items: center;
+      padding: clamp(1.75rem, 4vw, 3rem);
+      border-radius: var(--radius-md);
+      background:
+        radial-gradient(circle at 85% 22%, rgba(204, 92, 35, 0.24) 0%, transparent 55%),
+        linear-gradient(155deg, var(--sky-deep) 0%, var(--sky-plum) 48%, var(--espresso-dark) 100%);
+      color: var(--ink-light);
+      border: 1px solid rgba(227, 154, 68, 0.35);
+      box-shadow: 0 24px 60px rgba(30, 17, 10, 0.16);
+    }
+
+    @media (min-width: 860px) {
+      .peak-wrap {
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      }
+    }
+
+    .peak-title {
+      font-size: clamp(2rem, 1.45rem + 2.2vw, 3.15rem);
+      color: var(--ink-light);
+    }
+
+    .peak-copy {
+      margin-block-start: 0.9rem;
+      color: var(--ink-light-muted);
+      max-inline-size: 50ch;
+    }
+
+    .peak-cta-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      margin-block-start: 1.75rem;
+    }
+
+    @media (min-width: 520px) {
+      .peak-cta-row {
+        inline-size: fit-content;
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: 1fr;
+      }
+    }
+
+    .peak-steps {
+      list-style: none;
+      margin: 0;
+      padding: 1.5rem;
+      background: rgba(30, 17, 10, 0.56);
+      border: 1px solid rgba(240, 193, 115, 0.24);
+      border-radius: var(--radius-md);
+      display: grid;
+      gap: 1rem;
+    }
+
+    .peak-steps li {
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+      font-size: 0.92rem;
+      color: var(--ink-light-muted);
+    }
+
+    .peak-step-num {
+      inline-size: 28px;
+      block-size: 28px;
+      border-radius: 50%;
+      background: rgba(240, 193, 115, 0.18);
+      border: 1px solid rgba(240, 193, 115, 0.45);
+      color: var(--gold-leaf);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    /* ========================================================================
+       FOOTER & STICKY WHATSAPP BAR
+       ======================================================================== */
+    .site-footer {
+      background: var(--espresso-dark);
+      color: var(--ink-light-muted);
+      border-block-start: 1px solid rgba(240, 193, 115, 0.22);
+      padding-block: 2rem 6.25rem;
+      font-size: 0.875rem;
+    }
+
+    @media (min-width: 768px) {
+      .site-footer {
+        padding-block: 2.25rem 5.75rem;
+      }
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-leaf);
+    }
+
+    .sticky-wa {
+      position: fixed;
+      inset-block-end: 0;
+      inset-inline: 0;
+      z-index: 60;
+      padding: 0.65rem 1rem calc(0.65rem + env(safe-area-inset-bottom, 0px));
+      background: rgba(30, 17, 10, 0.94);
+      border-block-start: 1px solid rgba(240, 193, 115, 0.28);
+      backdrop-filter: blur(12px);
+      display: flex;
+      justify-content: center;
+    }
+
+    .sticky-wa-btn {
+      inline-size: 100%;
+      max-inline-size: 460px;
+      min-block-size: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.7rem 1.25rem;
+      border-radius: var(--radius-sm);
+      background: var(--wa-bg);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .sticky-wa-btn:hover {
+      background: var(--wa-hover);
+    }
+
+    @media (min-width: 768px) {
+      .sticky-wa {
+        inset-inline-start: auto;
+        inset-inline-end: 1.5rem;
+        inset-block-end: 1.5rem;
+        padding: 0;
+        background: transparent;
+        border: 0;
+        backdrop-filter: none;
+      }
+
+      .sticky-wa-btn {
+        inline-size: auto;
+        padding: 0.75rem 1.3rem;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .sticky-wa-btn:hover {
+          transform: translateY(-2px);
+        }
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="crest-brand" id="top">
+        <span class="crest-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="10" r="4"/>
+            <path d="M2 18 Q8 13 14 17 T22 15"/>
+            <path d="M2 21 H22"/>
+          </svg>
+        </span>
+        <span class="crest-text">
+          <span class="crest-name">Desert Magic</span>
+          <span class="crest-sub">Dubai Desert Safari</span>
+        </span>
+      </a>
+
+      <nav class="nav-wrap" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#safaris">Choose Your Safari</a></li>
+          <li><a href="#experience">The Experience</a></li>
+          <li><a href="#reserve">Peak Season</a></li>
+        </ul>
+
+        <a href="https://www.instagram.com/desert_magic_uae" class="ig-pill" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+          <span>@desert_magic_uae</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- 1. SCENIC PANORAMA HERO -->
+    <section class="scenic-hero">
+      <div class="scenic-sun" aria-hidden="true"></div>
+
+      <!-- Detailed layered sunset horizon: distant desert tent, palms, camel caravan, falconer silhouette -->
+      <div class="scenic-panorama" aria-hidden="true">
+        <svg viewBox="0 0 1440 280" preserveAspectRatio="none">
+          <!-- Far plum haze crest -->
+          <path d="M0 148 Q 280 92, 620 144 T 1180 112 Q 1340 100, 1440 124 L 1440 280 L 0 280 Z" fill="#471D34" fill-opacity="0.72"/>
+          <!-- Desert palm silhouettes on left horizon + traditional camp tent canopy -->
+          <g fill="#2C1222" transform="translate(150 96)">
+            <path d="M24 58 L27 20 L31 58 Z"/>
+            <path d="M26 22 C16 14 8 18 4 26 C12 22 20 22 26 24 Z"/>
+            <path d="M26 22 C36 12 45 16 50 25 C41 21 33 21 26 24 Z"/>
+            <path d="M26 22 C20 10 26 4 32 10 C30 15 28 19 26 22 Z"/>
+            <path d="M72 60 L102 38 L132 60 L124 60 L122 50 L82 50 L80 60 Z"/>
+          </g>
+          <!-- Warm camp lantern amber glow inside the distant tent -->
+          <circle cx="252" cy="146" r="10" fill="#F4CA7F" fill-opacity="0.45"/>
+
+          <!-- Mid terracotta dune -->
+          <path d="M0 185 Q 360 128, 720 176 T 1440 154 L 1440 280 L 0 280 Z" fill="#752C19" fill-opacity="0.9"/>
+
+          <!-- Camel caravan silhouette walking across sunset horizon -->
+          <g fill="#23140C" transform="translate(860 110) scale(0.84)">
+            <path d="M18 44 L22 25 C25 14 35 12 42 20 C46 13 56 12 61 22 L66 36 L68 55 L63 55 L61 38 L53 38 L52 55 L47 55 L47 36 L34 36 L32 55 L27 55 L27 38 L19 46 Z"/>
+            <path d="M78 42 L83 22 C88 12 97 12 103 21 C108 14 117 15 121 26 L124 38 L125 56 L120 56 L119 40 L108 40 L106 56 L101 56 L101 38 L89 39 L87 56 L82 56 Z"/>
+            <path d="M6 34 C9 26 14 26 17 34 L18 55 L14 55 L13 40 L9 55 L5 55 Z"/>
+          </g>
+
+          <!-- Falconer silhouette standing tall on sunset crest -->
+          <g fill="#1E110A" transform="translate(1150 108) scale(0.95)">
+            <circle cx="24" cy="14" r="7"/>
+            <path d="M15 24 L33 24 L37 64 L39 102 L11 102 L13 60 L2 47 L6 43 L15 51 Z"/>
+            <path d="M0 37 L10 32 L14 41 L3 44 Z"/>
+          </g>
+
+          <!-- Foreground espresso sand sweep -->
+          <path d="M0 222 Q 420 174, 880 218 T 1440 198 L 1440 280 L 0 280 Z" fill="#1E110A"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero-center-frame">
+          <p class="eyebrow eyebrow--light">Desert Magic UAE · Curated by Daria</p>
+          <h1 class="hero-h1">
+            Dubai Desert Safari
+            <em>Timeless evenings across golden dunes.</em>
+          </h1>
+          <p class="hero-lead">
+            Experience unhurried sunset dune drives, traditional camel trails, falcon encounters, and lantern-lit desert evenings tailored for quiet luxury.
+          </p>
+
+          <div class="hero-cta-pair">
+            <a href="https://wa.me/971503179588?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" class="btn btn-brass" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              <span>Book on WhatsApp</span>
+            </a>
+            <a href="#safaris" class="btn btn-ghost-light">Explore Safaris</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HERITAGE DETAIL RIBBON -->
+    <div class="heritage-ribbon">
+      <div class="container ribbon-grid">
+        <div class="ribbon-cell">
+          <div class="ribbon-label">Atmosphere</div>
+          <div class="ribbon-val">Calm &amp; Unhurried Pace</div>
+        </div>
+        <div class="ribbon-cell">
+          <div class="ribbon-label">Safari Formats</div>
+          <div class="ribbon-val">Boutique Group &amp; Private</div>
+        </div>
+        <div class="ribbon-cell">
+          <div class="ribbon-label">Peak Season</div>
+          <div class="ribbon-val">December to February</div>
+        </div>
+        <div class="ribbon-cell">
+          <div class="ribbon-label">Concierge</div>
+          <div class="ribbon-val">Direct WhatsApp w/ Daria</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. CHOOSE YOUR SAFARI: GROUP SAFARI, PRIVATE SAFARI, SUNSET EXPERIENCE -->
+    <section class="section section--parchment" id="safaris">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Choose Your Safari</p>
+          <h2 class="section-title">Tailored Evening Desert Journeys</h2>
+          <p class="section-desc">
+            Whether you join a quiet small group or reserve an entire private 4x4, every journey includes hotel pickup in Dubai and direct personal planning.
+          </p>
+        </div>
+
+        <div class="classic-grid-3">
+          <!-- GROUP SAFARI -->
+          <article class="classic-card">
+            <!-- PLACEHOLDER: Replace .classic-art--group with Daria's Group Safari photo -->
+            <div class="classic-art classic-art--group">
+              <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 148 Q 130 92, 260 138 T 400 116 L 400 240 L 0 240 Z" fill="#461D2E" fill-opacity="0.72"/>
+                <path d="M0 185 Q 190 145, 400 178 L 400 240 L 0 240 Z" fill="#1E110A"/>
+              </svg>
+              <span class="slot-chip">Photo Placeholder 01 · Group Safari</span>
+            </div>
+
+            <header class="classic-card-head">
+              <p class="eyebrow">Small-Group 4x4</p>
+              <h3 class="classic-card-title">Group Safari</h3>
+            </header>
+
+            <div class="classic-card-body">
+              <p>
+                Join fellow travelers in a comfortable, boutique group crossing of Dubai's golden dunes with relaxed stops for sunset photography and camp dining.
+              </p>
+              <div class="includes-heading">Journey Includes</div>
+              <ul class="includes-list">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Shared 4x4 Dubai pickup &amp; return</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Dune drive, sunset stop &amp; camel walk</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Lantern evening camp refreshments</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer class="classic-card-footer">
+              <a href="https://wa.me/971503179588?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" class="btn btn-mahogany" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                <span>Ask price on WhatsApp</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- PRIVATE SAFARI -->
+          <article class="classic-card">
+            <!-- PLACEHOLDER: Replace .classic-art--private with Daria's Private Safari photo -->
+            <div class="classic-art classic-art--private">
+              <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 155 Q 160 105, 310 142 L 400 128 L 400 240 L 0 240 Z" fill="#5D2418" fill-opacity="0.78"/>
+                <path d="M0 190 Q 210 155, 400 185 L 400 240 L 0 240 Z" fill="#1E110A"/>
+              </svg>
+              <span class="slot-chip">Photo Placeholder 02 · Private Safari</span>
+            </div>
+
+            <header class="classic-card-head">
+              <p class="eyebrow">Exclusive 4x4</p>
+              <h3 class="classic-card-title">Private Safari</h3>
+            </header>
+
+            <div class="classic-card-body">
+              <p>
+                A dedicated vehicle reserved solely for your partner, family, or private circle, guiding you to quiet dune crests at your own relaxed pace.
+              </p>
+              <div class="includes-heading">Journey Includes</div>
+              <ul class="includes-list">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Private car &amp; flexible departure window</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Secluded sunset pause &amp; gentle dune route</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Camel experience &amp; quiet evening camp</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer class="classic-card-footer">
+              <a href="https://wa.me/971503179588?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" class="btn btn-mahogany" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                <span>Ask price on WhatsApp</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- SUNSET EXPERIENCE -->
+          <article class="classic-card">
+            <!-- PLACEHOLDER: Replace .classic-art--sunset with Daria's Sunset & Falconry photo -->
+            <div class="classic-art classic-art--sunset">
+              <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 150 Q 140 98, 260 140 T 400 120 L 400 240 L 0 240 Z" fill="#461D2E" fill-opacity="0.72"/>
+                <path d="M0 186 Q 190 150, 400 178 L 400 240 L 0 240 Z" fill="#1E110A"/>
+              </svg>
+              <span class="slot-chip">Photo Placeholder 03 · Sunset Experience</span>
+            </div>
+
+            <header class="classic-card-head">
+              <p class="eyebrow">Golden Hour Focus</p>
+              <h3 class="classic-card-title">Sunset Experience</h3>
+            </header>
+
+            <div class="classic-card-body">
+              <p>
+                Shaped specifically around golden-hour dunes, quiet falcon encounters on the ridge, camel silhouettes, and serene twilight skies before camp dinner.
+              </p>
+              <div class="includes-heading">Journey Includes</div>
+              <ul class="includes-list">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Timed arrival for purple-orange dusk</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Unhurried falcon &amp; camel ridge portraits</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Calm evening camp welcome</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer class="classic-card-footer">
+              <a href="https://wa.me/971503179588?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" class="btn btn-mahogany" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                <span>Ask price on WhatsApp</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE EXPERIENCE: DETAILED ILLUSTRATED STAGES + MEDIA GALLERY SLOTS -->
+    <section class="section section--mahogany" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--light">The Experience</p>
+          <h2 class="section-title">From Sunlit Dunes to Starlit Camp</h2>
+          <p class="section-desc">
+            A classical desert evening pacing comfort, calm landscapes, and traditional Emirati hospitality without rush or crowds.
+          </p>
+        </div>
+
+        <div class="itinerary-grid">
+          <div class="itinerary-card">
+            <span class="medallion" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 19 6-6 4 3 6-7 4 4"/><path d="M2 21h20"/></svg>
+            </span>
+            <span class="itinerary-step">Chapter 01</span>
+            <h3 class="itinerary-title">Dune Drive</h3>
+            <p class="itinerary-text">
+              Travel smoothly across golden-red crests in a climate-controlled 4x4 as shadows lengthen across untouched sand slopes.
+            </p>
+          </div>
+
+          <div class="itinerary-card">
+            <span class="medallion" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10V2"/><path d="m4.93 10.93 1.41 1.41"/><path d="M2 18h2"/><path d="M20 18h2"/><path d="m19.07 10.93-1.41 1.41"/><path d="M22 22H2"/><path d="m8 6 4-4 4 4"/><path d="M16 18a4 4 0 0 0-8 0"/></svg>
+            </span>
+            <span class="itinerary-step">Chapter 02</span>
+            <h3 class="itinerary-title">Sunset Stop</h3>
+            <p class="itinerary-text">
+              Pause on the high ridge while deep violet blends into warm ember orange, giving ample quiet time for falcon &amp; twilight photos.
+            </p>
+          </div>
+
+          <div class="itinerary-card">
+            <span class="medallion" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m14.5 9.5-5 5M9.5 9.5l1.5 1.5"/></svg>
+            </span>
+            <span class="itinerary-step">Chapter 03</span>
+            <h3 class="itinerary-title">Camel Ride</h3>
+            <p class="itinerary-text">
+              Enjoy a serene desert walk by camel along soft evening dunes, capturing the quiet rhythm of traditional desert travel.
+            </p>
+          </div>
+
+          <div class="itinerary-card">
+            <span class="medallion" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </span>
+            <span class="itinerary-step">Chapter 04</span>
+            <h3 class="itinerary-title">Evening Camp</h3>
+            <p class="itinerary-text">
+              Unwind beneath soft lanterns with Arabic tea, warm dates, and calm evening hospitality under cool winter desert stars.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-placeholders">
+          <!-- PLACEHOLDER: Insert Daria's horizontal sunset dunes photo or video -->
+          <div class="gallery-slot">
+            <svg viewBox="0 0 480 180" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 95 Q 160 48, 320 92 T 480 76 L 480 180 L 0 180 Z" fill="#471D34" fill-opacity="0.72"/>
+              <path d="M0 135 Q 230 100, 480 128 L 480 180 L 0 180 Z" fill="#1E110A"/>
+            </svg>
+            <div class="gallery-slot-label">
+              <strong>Gallery Slot 01 · Sunset Falconer &amp; Dunes</strong>
+              <span>Replace with Daria's real safari photography or film</span>
+            </div>
+          </div>
+
+          <!-- PLACEHOLDER: Insert Daria's camel caravan or evening camp photo/video -->
+          <div class="gallery-slot gallery-slot--camp">
+            <svg viewBox="0 0 480 180" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 102 Q 180 60, 340 96 L 480 80 L 480 180 L 0 180 Z" fill="#5D2418" fill-opacity="0.76"/>
+              <path d="M0 140 Q 240 112, 480 134 L 480 180 L 0 180 Z" fill="#1E110A"/>
+            </svg>
+            <div class="gallery-slot-label">
+              <strong>Gallery Slot 02 · Camel Caravan &amp; Evening Camp</strong>
+              <span>Replace with Daria's real camp &amp; twilight shots</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FINAL CTA: PEAK SEASON DECEMBER TO FEBRUARY -->
+    <section class="section section--parchment" id="reserve">
+      <div class="container">
+        <div class="peak-wrap">
+          <div>
+            <p class="eyebrow eyebrow--light">Peak Season · December to February</p>
+            <h2 class="peak-title">Reserve Your Evening Date</h2>
+            <p class="peak-copy">
+              Winter evenings from December to February offer Dubai's crispest sunset horizons and mild camp temperatures. Message Daria on WhatsApp to confirm availability for your preferred group or private car.
+            </p>
+
+            <div class="peak-cta-row">
+              <a href="https://wa.me/971503179588?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" class="btn btn-brass" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                <span>Reserve Your Date</span>
+              </a>
+              <a href="https://www.instagram.com/desert_magic_uae" class="btn btn-ghost-light" target="_blank" rel="noopener">
+                <span>@desert_magic_uae</span>
+              </a>
+            </div>
+          </div>
+
+          <ol class="peak-steps">
+            <li>
+              <span class="peak-step-num" aria-hidden="true">1</span>
+              <span>Tap WhatsApp and share your preferred travel date in Dubai.</span>
+            </li>
+            <li>
+              <span class="peak-step-num" aria-hidden="true">2</span>
+              <span>Choose Group Safari, Private 4x4 Safari, or Sunset Experience and group count.</span>
+            </li>
+            <li>
+              <span class="peak-step-num" aria-hidden="true">3</span>
+              <span>Receive personal rates, pickup time, and instant confirmation from Daria.</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Desert Magic UAE · Hosted by Daria · Dubai, United Arab Emirates</span>
+      <div class="footer-links">
+        <a href="https://wa.me/971503179588?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" target="_blank" rel="noopener">WhatsApp +971 50 317 9588</a>
+        <a href="https://www.instagram.com/desert_magic_uae" target="_blank" rel="noopener">Instagram @desert_magic_uae</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY WHATSAPP BUTTON AT BOTTOM -->
+  <div class="sticky-wa">
+    <a href="https://wa.me/971503179588?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" class="sticky-wa-btn" target="_blank" rel="noopener">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      <span>WhatsApp to Book Desert Safari</span>
+    </a>
+  </div>
+</body>
+</html>
