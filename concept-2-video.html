@@ -163,6 +163,32 @@
       }
     }
 
+    .header-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .mobile-back {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 40px;
+      padding: 0.4rem 0.85rem;
+      border: 1px solid var(--sand-border-strong);
+      border-radius: 999px;
+      background: var(--sand-cream);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink-espresso);
+    }
+
+    @media (min-width: 780px) {
+      .mobile-back {
+        display: none;
+      }
+    }
+
     .ig-pill {
       display: inline-flex;
       align-items: center;
@@ -239,11 +265,11 @@
     .video-hero {
       position: relative;
       isolation: isolate;
-      min-block-size: clamp(540px, 82svh, 760px);
+      min-block-size: clamp(500px, 78svh, 720px);
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding-block: clamp(3rem, 7vw, 5.25rem) clamp(1.5rem, 4vw, 2.25rem);
+      justify-content: center;
+      padding-block: clamp(3.5rem, 8vw, 6rem);
       overflow: hidden;
       background: var(--ink-espresso);
       color: var(--ink-ivory);
@@ -272,9 +298,7 @@
     .hero-center {
       max-inline-size: 46rem;
       margin-inline: auto;
-      margin-block: auto;
       text-align: center;
-      padding-block: 1rem 2.25rem;
     }
 
     .hero-kicker {
@@ -332,41 +356,6 @@
         grid-auto-flow: column;
         grid-auto-columns: 1fr;
       }
-    }
-
-    .hero-film-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem 1.25rem;
-      padding-block-start: 1.15rem;
-      border-block-start: 1px solid rgba(245, 213, 155, 0.26);
-      font-size: 0.8rem;
-      color: var(--ink-ivory-soft);
-    }
-
-    .film-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.42rem 0.9rem;
-      border-radius: 999px;
-      border: 1px solid rgba(245, 213, 155, 0.5);
-      background: rgba(43, 29, 18, 0.56);
-      backdrop-filter: blur(8px);
-      color: var(--gold-pale);
-      font-family: var(--font-sans);
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      cursor: pointer;
-    }
-
-    .film-toggle:hover {
-      background: rgba(43, 29, 18, 0.78);
-      border-color: var(--gold-dune);
     }
 
     /* ========================================================================
@@ -755,15 +744,19 @@
       </a>
 
       <nav class="nav-links" aria-label="Page sections">
+        <a href="index.html">All Concepts</a>
         <a href="#safaris">Safaris</a>
         <a href="#experience">The Experience</a>
         <a href="#reserve">Peak Season</a>
       </nav>
 
-      <a href="https://www.instagram.com/desert_magic_uae" class="ig-pill" target="_blank" rel="noopener">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
-        <span>@desert_magic_uae</span>
-      </a>
+      <div class="header-pills">
+        <a href="index.html" class="mobile-back">All Concepts</a>
+        <a href="https://www.instagram.com/desert_magic_uae" class="ig-pill" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+          <span>@desert_magic_uae</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -776,7 +769,7 @@
       <div class="hero-bg-scrim" aria-hidden="true"></div>
 
       <div class="container hero-center">
-        <span class="hero-kicker">Desert Magic UAE · Curated by Daria</span>
+        <span class="hero-kicker">Desert Magic UAE · Peak Season Dec to Feb</span>
         <h1 class="hero-h1">
           Dubai Desert Safari
           <em>Quiet evenings over warm golden dunes.</em>
@@ -792,13 +785,6 @@
           </a>
           <a href="#safaris" class="btn btn-outline-cream">Choose Your Safari</a>
         </div>
-      </div>
-
-      <div class="container hero-film-bar">
-        <span>Peak Season · December to February · Dubai Desert</span>
-        <button type="button" class="film-toggle" id="film-toggle" aria-pressed="false" aria-label="Pause background dune film">
-          <span id="film-toggle-label">Pause Film</span>
-        </button>
       </div>
     </section>
 
@@ -987,6 +973,7 @@
     <div class="container footer-flex">
       <span>Desert Magic UAE · Hosted by Daria · Dubai, UAE</span>
       <div class="footer-links">
+        <a href="index.html">All 3 Concepts</a>
         <a href="https://wa.me/971503179588?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" target="_blank" rel="noopener">WhatsApp +971 50 317 9588</a>
         <a href="https://www.instagram.com/desert_magic_uae" target="_blank" rel="noopener">@desert_magic_uae</a>
       </div>
@@ -1003,47 +990,10 @@
 
   <script>
     (function () {
-      var reducedQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-      var heroFilm = document.getElementById('hero-bg-film');
-      var toggle = document.getElementById('film-toggle');
-      var label = document.getElementById('film-toggle-label');
-      var bannerVideo = document.querySelector('.banner-bg-video');
-      var reelVideos = document.querySelectorAll('.reel-video');
-
-      function applyMotionPref(reduced) {
-        if (reduced) {
-          document.querySelectorAll('video[autoplay]').forEach(function (v) {
-            v.removeAttribute('autoplay');
-            v.pause();
-          });
-          if (toggle && label) {
-            toggle.setAttribute('aria-pressed', 'true');
-            toggle.setAttribute('aria-label', 'Play background dune film');
-            label.textContent = 'Play Film';
-          }
-        }
-      }
-
-      applyMotionPref(reducedQuery.matches);
-      reducedQuery.addEventListener('change', function (e) { applyMotionPref(e.matches); });
-
-      if (toggle && heroFilm && label) {
-        toggle.addEventListener('click', function () {
-          if (heroFilm.paused) {
-            heroFilm.play();
-            if (bannerVideo) bannerVideo.play();
-            reelVideos.forEach(function (v) { v.play(); });
-            toggle.setAttribute('aria-pressed', 'false');
-            toggle.setAttribute('aria-label', 'Pause background dune film');
-            label.textContent = 'Pause Film';
-          } else {
-            heroFilm.pause();
-            if (bannerVideo) bannerVideo.pause();
-            reelVideos.forEach(function (v) { v.pause(); });
-            toggle.setAttribute('aria-pressed', 'true');
-            toggle.setAttribute('aria-label', 'Play background dune film');
-            label.textContent = 'Play Film';
-          }
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('video[autoplay]').forEach(function (v) {
+          v.removeAttribute('autoplay');
+          v.pause();
         });
       }
     })();
