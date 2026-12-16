@@ -405,7 +405,7 @@
       color: var(--ink-muted-light);
     }
 
-    /* Hero Media Slot Placeholder (Architectural dusk card for Daria's reel/photo) */
+    /* Hero Media Frame (Vertical twilight dune video + live caption) */
     .hero-media-slot {
       position: relative;
       justify-self: end;
@@ -413,64 +413,59 @@
       max-inline-size: 380px;
       aspect-ratio: 4 / 5;
       border-radius: var(--radius-lg);
-      border: 1px solid rgba(243, 196, 125, 0.35);
-      background:
-        radial-gradient(circle at 70% 28%, rgba(243, 196, 125, 0.28) 0%, transparent 45%),
-        linear-gradient(170deg, rgba(42, 20, 56, 0.82) 0%, rgba(150, 59, 27, 0.56) 55%, rgba(26, 15, 10, 0.94) 100%);
-      backdrop-filter: blur(8px);
-      padding: 1.5rem;
+      border: 1px solid rgba(243, 196, 125, 0.38);
+      background: var(--earth-950);
+      overflow: hidden;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      overflow: hidden;
-      box-shadow: 0 28px 60px rgba(10, 5, 14, 0.48);
+      justify-content: flex-end;
+      box-shadow: 0 28px 60px rgba(10, 5, 14, 0.55);
     }
 
-    .slot-horizon {
-      position: relative;
-      flex: 1;
-      display: grid;
-      place-items: center;
-    }
-
-    .slot-dunes-bg {
+    .media-fill {
       position: absolute;
       inset: 0;
-      opacity: 0.72;
-      pointer-events: none;
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+      display: block;
     }
 
-    .slot-badge {
+    .media-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20, 10, 28, 0.14) 0%, rgba(20, 10, 28, 0.05) 45%, rgba(20, 10, 14, 0.86) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-slot-overlay {
       position: relative;
       z-index: 2;
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 0.4rem;
-      padding: 1rem 1.2rem;
-      border: 1px dashed rgba(243, 196, 125, 0.5);
-      border-radius: var(--radius-md);
-      background: rgba(21, 11, 30, 0.62);
+      padding: 1.35rem 1.4rem;
+      display: grid;
+      gap: 0.75rem;
     }
 
-    .slot-kicker {
-      font-size: 0.7rem;
+    .slot-badge-pill {
+      justify-self: start;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid rgba(243, 196, 125, 0.45);
+      background: rgba(21, 11, 30, 0.68);
+      backdrop-filter: blur(6px);
+      font-size: 0.68rem;
       font-weight: 700;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--gold-sand);
     }
 
     .slot-caption {
       font-family: var(--font-serif);
-      font-size: 1.15rem;
+      font-size: 1.25rem;
+      line-height: 1.2;
       color: var(--ink-light);
-    }
-
-    .slot-hint {
-      font-size: 0.78rem;
-      color: var(--ink-muted-light);
     }
 
     .hero-slot-footer {
@@ -480,8 +475,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.75rem;
-      padding-block-start: 1rem;
-      border-block-start: 1px solid rgba(243, 196, 125, 0.2);
+      padding-block-start: 0.85rem;
+      border-block-start: 1px solid rgba(243, 196, 125, 0.28);
       font-size: 0.8125rem;
       color: var(--gold-soft);
     }
@@ -490,7 +485,7 @@
       .hero-media-slot {
         justify-self: stretch;
         max-inline-size: none;
-        aspect-ratio: 16 / 10;
+        aspect-ratio: 4 / 3;
       }
     }
 
@@ -566,45 +561,46 @@
       display: grid;
       place-items: end start;
       padding: 1rem;
-      border-block-end: 1px solid rgba(243, 196, 125, 0.16);
+      border-block-end: 1px solid rgba(243, 196, 125, 0.2);
+      background: var(--earth-950);
     }
 
-    .card-visual--group {
-      background:
-        radial-gradient(circle at 75% 32%, rgba(243, 196, 125, 0.6) 0%, rgba(229, 141, 53, 0.2) 32%, transparent 62%),
-        linear-gradient(180deg, #271333 0%, #7E3122 58%, #26160E 100%);
-    }
-
-    .card-visual--private {
-      background:
-        radial-gradient(circle at 28% 36%, rgba(255, 225, 168, 0.45) 0%, rgba(201, 91, 36, 0.28) 38%, transparent 68%),
-        linear-gradient(180deg, #1E0F29 0%, #9E401C 56%, #23140D 100%);
-    }
-
-    .card-visual--sunset {
-      background:
-        radial-gradient(circle at 50% 48%, rgba(255, 242, 204, 0.72) 0%, rgba(229, 141, 53, 0.36) 28%, transparent 62%),
-        linear-gradient(180deg, #321642 0%, #B44A21 56%, #22120B 100%);
-    }
-
-    .card-visual-dunes {
+    .card-visual img {
       position: absolute;
-      inset-inline: 0;
-      inset-block-end: 0;
+      inset: 0;
       inline-size: 100%;
-      block-size: 56%;
+      block-size: 100%;
+      object-fit: cover;
+      object-position: center 62%;
+      transition: transform 0.5s ease;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .safari-card:hover .card-visual img {
+        transform: scale(1.035);
+      }
+    }
+
+    .card-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 42%, rgba(20, 10, 14, 0.72) 100%);
       pointer-events: none;
+      z-index: 1;
     }
 
     .card-slot-label {
       position: relative;
       z-index: 2;
-      padding: 0.35rem 0.65rem;
-      border: 1px dashed rgba(243, 196, 125, 0.48);
-      border-radius: var(--radius-sm);
+      padding: 0.34rem 0.72rem;
+      border: 1px solid rgba(243, 196, 125, 0.42);
+      border-radius: 999px;
       background: rgba(21, 11, 30, 0.72);
-      font-size: 0.7rem;
-      letter-spacing: 0.08em;
+      backdrop-filter: blur(6px);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--gold-soft);
     }
@@ -727,63 +723,61 @@
       gap: 1.25rem;
     }
 
-    .exp-placeholder {
+    .exp-media-frame {
       position: relative;
+      aspect-ratio: 16 / 10;
       border-radius: var(--radius-md);
       overflow: hidden;
-      padding: 1.5rem;
+      padding: 1.25rem;
       color: var(--ink-light);
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
       border: 1px solid var(--sand-line);
+      background: var(--earth-950);
     }
 
-    .exp-placeholder--wide {
-      aspect-ratio: 16 / 10;
-      background:
-        radial-gradient(circle at 72% 40%, rgba(255, 232, 180, 0.55) 0%, rgba(229, 141, 53, 0.25) 36%, transparent 68%),
-        linear-gradient(175deg, #2D143B 0%, #9E3D1C 58%, #1C110B 100%);
-    }
-
-    .exp-placeholder--tall {
-      aspect-ratio: 16 / 10;
-      background:
-        radial-gradient(circle at 30% 35%, rgba(243, 196, 125, 0.42) 0%, transparent 55%),
-        linear-gradient(165deg, #1E0F29 0%, #5B2340 46%, #B45225 78%, #26160E 100%);
-    }
-
-    .exp-placeholder-art {
+    .exp-media-frame video,
+    .exp-media-frame img {
       position: absolute;
-      inset-inline: 0;
-      inset-block-end: 0;
+      inset: 0;
       inline-size: 100%;
-      block-size: 72%;
-      pointer-events: none;
+      block-size: 100%;
+      object-fit: cover;
+      display: block;
     }
 
-    .exp-placeholder-box {
+    .exp-media-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 42%, rgba(20, 10, 14, 0.84) 100%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .exp-media-caption {
       position: relative;
       z-index: 2;
-      padding: 0.9rem 1rem;
-      border: 1px dashed rgba(243, 196, 125, 0.5);
+      padding: 0.75rem 0.95rem;
+      border: 1px solid rgba(243, 196, 125, 0.32);
       border-radius: var(--radius-sm);
-      background: rgba(21, 11, 30, 0.76);
+      background: rgba(21, 11, 30, 0.66);
       backdrop-filter: blur(6px);
     }
 
-    .exp-placeholder-tag {
-      font-size: 0.7rem;
+    .exp-media-tag {
+      font-size: 0.68rem;
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--gold-sand);
     }
 
-    .exp-placeholder-title {
+    .exp-media-title {
       font-family: var(--font-serif);
-      font-size: 1.25rem;
-      margin-block-start: 0.2rem;
+      font-size: 1.2rem;
+      margin-block-start: 0.15rem;
     }
 
     /* ========================================================================
@@ -1010,22 +1004,19 @@
           <p class="hero-note">Direct WhatsApp coordination for dates, pickup, and private vehicle availability.</p>
         </div>
 
-        <!-- PLACEHOLDER: Replace .hero-media-slot with Daria's featured vertical sunset photo or muted looping <video> -->
-        <aside class="hero-media-slot" aria-label="Featured safari visual placeholder">
-          <div class="slot-horizon">
-            <svg class="slot-dunes-bg" viewBox="0 0 360 360" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M0 245 Q 110 195, 220 232 T 360 210 L 360 360 L 0 360 Z" fill="#6D2A19" fill-opacity="0.65"/>
-              <path d="M0 285 Q 150 248, 280 282 L 360 272 L 360 360 L 0 360 Z" fill="#1A0F0A" fill-opacity="0.9"/>
-            </svg>
-            <div class="slot-badge">
-              <span class="slot-kicker">Hero Media Placeholder</span>
-              <span class="slot-caption">Falconer &amp; Sunset Dunes Reel</span>
-              <span class="slot-hint">Drop Daria's 4:5 photo or vertical MP4 here</span>
+        <!-- Featured twilight safari reel playing inside atmospheric glass frame -->
+        <aside class="hero-media-slot" aria-label="Falconer on Dubai dunes sunset reel">
+          <video class="media-fill" autoplay muted loop playsinline width="640" height="800" poster="assets/falconer-dusk-vertical.jpg" aria-label="Emirati falconer silhouetted on golden Dubai dunes at sunset">
+            <source src="assets/falconer-dusk-reel.mp4" type="video/mp4">
+          </video>
+          <div class="media-scrim" aria-hidden="true"></div>
+          <div class="hero-slot-overlay">
+            <span class="slot-badge-pill">Dubai Dusk · Falconry</span>
+            <p class="slot-caption">Quiet Sunset Over Golden Dunes</p>
+            <div class="hero-slot-footer">
+              <span>@desert_magic_uae</span>
+              <span>Peak Season: Dec to Feb</span>
             </div>
-          </div>
-          <div class="hero-slot-footer">
-            <span>@desert_magic_uae</span>
-            <span>Peak Season: Dec to Feb</span>
           </div>
         </aside>
       </div>
@@ -1045,13 +1036,9 @@
         <div class="safari-grid">
           <!-- CARD 1: GROUP SAFARI -->
           <article class="safari-card">
-            <!-- PLACEHOLDER: Replace .card-visual--group background with Daria's real Group Safari photo -->
-            <div class="card-visual card-visual--group">
-              <svg class="card-visual-dunes" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 95 Q 120 40, 250 85 T 400 68 L 400 180 L 0 180 Z" fill="#461D2E" fill-opacity="0.72"/>
-                <path d="M0 130 Q 170 92, 320 128 L 400 118 L 400 180 L 0 180 Z" fill="#1A0F0A"/>
-              </svg>
-              <span class="card-slot-label">Photo Slot 01 · Group Safari</span>
+            <div class="card-visual">
+              <img src="assets/safari-group-dunes.jpg" width="720" height="960" loading="lazy" alt="4x4 vehicle crossing golden Dubai desert dunes during sunset glow">
+              <span class="card-slot-label">Shared 4x4 Crossing</span>
             </div>
 
             <header class="card-header">
@@ -1080,13 +1067,9 @@
 
           <!-- CARD 2: PRIVATE SAFARI -->
           <article class="safari-card">
-            <!-- PLACEHOLDER: Replace .card-visual--private background with Daria's real Private Safari photo -->
-            <div class="card-visual card-visual--private">
-              <svg class="card-visual-dunes" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 105 Q 150 55, 290 92 L 400 78 L 400 180 L 0 180 Z" fill="#5A2218" fill-opacity="0.78"/>
-                <path d="M0 135 Q 200 102, 400 130 L 400 180 L 0 180 Z" fill="#1A0F0A"/>
-              </svg>
-              <span class="card-slot-label">Photo Slot 02 · Private Safari</span>
+            <div class="card-visual">
+              <img src="assets/safari-private-sunset.jpg" width="720" height="960" loading="lazy" alt="Private sunset desert seating with brass lantern overlooking distant camel ridge">
+              <span class="card-slot-label">Private Sunset Overlook</span>
             </div>
 
             <header class="card-header">
@@ -1115,13 +1098,9 @@
 
           <!-- CARD 3: SUNSET EXPERIENCE -->
           <article class="safari-card">
-            <!-- PLACEHOLDER: Replace .card-visual--sunset background with Daria's real Sunset / Falconry photo -->
-            <div class="card-visual card-visual--sunset">
-              <svg class="card-visual-dunes" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 98 Q 140 50, 260 90 T 400 72 L 400 180 L 0 180 Z" fill="#461D2E" fill-opacity="0.72"/>
-                <path d="M0 132 Q 190 96, 400 124 L 400 180 L 0 180 Z" fill="#1A0F0A"/>
-              </svg>
-              <span class="card-slot-label">Photo Slot 03 · Sunset &amp; Falcon</span>
+            <div class="card-visual">
+              <img src="assets/sunset-camels-vertical.jpg" width="720" height="960" loading="lazy" alt="Camels silhouetted along golden Dubai dune crest at sunset">
+              <span class="card-slot-label">Golden Hour Horizon</span>
             </div>
 
             <header class="card-header">
@@ -1206,27 +1185,21 @@
           </ol>
 
           <div class="exp-media-stack">
-            <!-- PLACEHOLDER: Replace with Daria's horizontal sunset dunes / camel caravan video or photo -->
-            <div class="exp-placeholder exp-placeholder--wide">
-              <svg class="exp-placeholder-art" viewBox="0 0 480 200" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 110 Q 150 62, 310 105 T 480 86 L 480 200 L 0 200 Z" fill="#4B2246" fill-opacity="0.72"/>
-                <path d="M0 148 Q 210 108, 480 142 L 480 200 L 0 200 Z" fill="#1A0F0A"/>
-              </svg>
-              <div class="exp-placeholder-box">
-                <div class="exp-placeholder-tag">Video / Photo Placeholder 01</div>
-                <div class="exp-placeholder-title">Camel Silhouette at Sunset Dusk</div>
+            <div class="exp-media-frame">
+              <video autoplay muted loop playsinline width="1152" height="648" poster="assets/hero-sunset-dunes.jpg" aria-label="Sunset over golden dunes with falconer in Dubai">
+                <source src="assets/hero-falconer-film.mp4" type="video/mp4">
+              </video>
+              <div class="exp-media-caption">
+                <div class="exp-media-tag">Sunset Film · Falconry &amp; Dunes</div>
+                <div class="exp-media-title">Warm Horizon Light Across the Ridge</div>
               </div>
             </div>
 
-            <!-- PLACEHOLDER: Replace with Daria's camp / falconer atmospheric reel or photo -->
-            <div class="exp-placeholder exp-placeholder--tall">
-              <svg class="exp-placeholder-art" viewBox="0 0 480 200" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 118 Q 180 74, 340 112 L 480 96 L 480 200 L 0 200 Z" fill="#6D2A19" fill-opacity="0.74"/>
-                <path d="M0 152 Q 240 120, 480 148 L 480 200 L 0 200 Z" fill="#1A0F0A"/>
-              </svg>
-              <div class="exp-placeholder-box">
-                <div class="exp-placeholder-tag">Video / Photo Placeholder 02</div>
-                <div class="exp-placeholder-title">Dune Ridge &amp; Lantern Evening Camp</div>
+            <div class="exp-media-frame">
+              <img src="assets/safari-evening-camp.jpg" width="1280" height="720" loading="lazy" alt="Quiet lantern-lit evening camp with warm firelight beneath twilight desert stars">
+              <div class="exp-media-caption">
+                <div class="exp-media-tag">Evening Camp · Twilight Sanctuary</div>
+                <div class="exp-media-title">Warm Lanterns &amp; Intimate Desert Dining</div>
               </div>
             </div>
           </div>
@@ -1275,5 +1248,10 @@
       <span>WhatsApp to Reserve Desert Safari</span>
     </a>
   </div>
+  <script>
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('video[autoplay]').forEach(function (v) { v.pause(); });
+    }
+  </script>
 </body>
 </html>

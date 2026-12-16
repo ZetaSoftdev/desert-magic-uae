@@ -323,22 +323,21 @@
       }
     }
 
-    /* Main Cinema Frame Placeholder: flexible height on mobile, 16:9 widescreen on desktop */
+    /* Main Cinema Frame: ambient full-bleed looping sunset video */
     .cinema-stage {
       position: relative;
       margin-block-start: clamp(2rem, 4vw, 3.25rem);
       border-radius: var(--radius-md);
       overflow: hidden;
       border: 1px solid var(--line-gold);
-      min-block-size: 300px;
-      background:
-        radial-gradient(circle at 68% 42%, rgba(255, 232, 184, 0.45) 0%, rgba(229, 141, 53, 0.24) 26%, transparent 56%),
-        linear-gradient(180deg, #1E0E2A 0%, #4E2244 38%, #A3411D 72%, #24130B 100%);
+      aspect-ratio: 16 / 10;
+      min-block-size: 230px;
+      background: var(--bg-obsidian);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 1.15rem;
-      padding: clamp(1rem, 3vw, 2rem);
+      gap: 1rem;
+      padding: clamp(0.9rem, 2.5vw, 1.75rem);
       box-shadow: 0 36px 80px rgba(0, 0, 0, 0.55);
     }
 
@@ -349,13 +348,24 @@
       }
     }
 
-    .cinema-dunes {
+    .cinema-video,
+    .reel-video,
+    .strip-video {
       position: absolute;
-      inset-inline: 0;
-      inset-block-end: 0;
+      inset: 0;
       inline-size: 100%;
-      block-size: 46%;
+      block-size: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cinema-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(17, 9, 21, 0.55) 0%, transparent 28%, transparent 66%, rgba(17, 9, 21, 0.82) 100%);
       pointer-events: none;
+      z-index: 1;
     }
 
     .cinema-top-bar {
@@ -370,44 +380,7 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--accent-champagne);
-    }
-
-    .cinema-center {
-      position: relative;
-      z-index: 2;
-      align-self: center;
-      text-align: center;
-      padding: 1rem 1.4rem;
-      border: 1px dashed var(--line-gold-strong);
-      border-radius: var(--radius-md);
-      background: rgba(17, 9, 21, 0.68);
-      backdrop-filter: blur(8px);
-      max-inline-size: 380px;
-    }
-
-    .play-ring {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      inline-size: 52px;
-      block-size: 52px;
-      border-radius: 50%;
-      border: 1px solid var(--accent-gold);
-      color: var(--accent-gold);
-      margin-block-end: 0.75rem;
-      background: rgba(17, 9, 21, 0.55);
-    }
-
-    .cinema-slot-title {
-      font-family: var(--font-serif);
-      font-size: 1.35rem;
-      color: var(--ink-light);
-    }
-
-    .cinema-slot-sub {
-      margin-block-start: 0.25rem;
-      font-size: 0.8rem;
-      color: var(--ink-muted);
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
     }
 
     .cinema-bottom-bar {
@@ -415,10 +388,40 @@
       z-index: 2;
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       justify-content: space-between;
-      gap: 0.4rem 1rem;
-      font-size: 0.75rem;
-      color: var(--ink-muted);
+      gap: 0.5rem 1rem;
+      font-size: 0.78rem;
+      color: var(--ink-light);
+    }
+
+    .cinema-caption {
+      font-family: var(--font-serif);
+      font-size: clamp(1rem, 0.9rem + 0.45vw, 1.35rem);
+      color: var(--ink-light);
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+    }
+
+    .cinema-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.36rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--line-gold-strong);
+      background: rgba(17, 9, 21, 0.74);
+      backdrop-filter: blur(6px);
+      color: var(--accent-champagne);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .cinema-toggle:hover {
+      border-color: var(--accent-gold);
+      background: rgba(45, 22, 54, 0.85);
     }
 
     /* ========================================================================
@@ -490,74 +493,49 @@
       position: relative;
       aspect-ratio: 4 / 5;
       overflow: hidden;
-      padding: 1.15rem;
+      padding: 1rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       border-block-end: 1px solid var(--line-gold);
+      background: var(--bg-obsidian);
     }
 
-    .reel-frame--group {
-      background:
-        radial-gradient(circle at 72% 28%, rgba(234, 193, 132, 0.5) 0%, rgba(170, 66, 30, 0.25) 35%, transparent 65%),
-        linear-gradient(175deg, #24102F 0%, #86331D 62%, #18100C 100%);
-    }
-
-    .reel-frame--private {
-      background:
-        radial-gradient(circle at 28% 36%, rgba(248, 232, 206, 0.42) 0%, rgba(170, 66, 30, 0.28) 38%, transparent 68%),
-        linear-gradient(175deg, #160A1D 0%, #9E431E 60%, #18100C 100%);
-    }
-
-    .reel-frame--sunset {
-      background:
-        radial-gradient(circle at 50% 42%, rgba(255, 236, 196, 0.64) 0%, rgba(229, 141, 53, 0.28) 32%, transparent 66%),
-        linear-gradient(175deg, #2E133D 0%, #B44B20 60%, #18100C 100%);
-    }
-
-    .reel-dunes {
+    .reel-frame::after {
+      content: "";
       position: absolute;
-      inset-inline: 0;
-      inset-block-end: 0;
-      inline-size: 100%;
-      block-size: 46%;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(17, 9, 21, 0.35) 0%, transparent 32%, rgba(17, 9, 21, 0.72) 100%);
       pointer-events: none;
+      z-index: 1;
     }
 
     .reel-pill {
       position: relative;
       z-index: 2;
       align-self: start;
-      padding: 0.3rem 0.6rem;
-      border: 1px solid rgba(234, 193, 132, 0.34);
-      border-radius: var(--radius-sm);
+      padding: 0.32rem 0.68rem;
+      border: 1px solid rgba(234, 193, 132, 0.42);
+      border-radius: 999px;
       background: rgba(17, 9, 21, 0.72);
+      backdrop-filter: blur(6px);
       font-size: 0.68rem;
-      letter-spacing: 0.14em;
+      font-weight: 600;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--accent-champagne);
     }
 
-    .reel-slot-box {
+    .reel-caption-bar {
       position: relative;
       z-index: 2;
-      align-self: center;
-      text-align: center;
-      padding: 0.85rem 1rem;
-      border: 1px dashed var(--line-gold-strong);
-      border-radius: var(--radius-sm);
-      background: rgba(17, 9, 21, 0.74);
-      font-size: 0.78rem;
-      color: var(--ink-muted);
-    }
-
-    .reel-slot-box strong {
-      display: block;
-      font-family: var(--font-serif);
-      font-size: 1.05rem;
-      font-weight: 500;
-      color: var(--ink-light);
-      margin-block-end: 0.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      color: var(--accent-champagne);
+      opacity: 0.92;
     }
 
     .reel-header {
@@ -648,29 +626,31 @@
       position: relative;
       border-radius: var(--radius-md);
       overflow: hidden;
-      min-block-size: 240px;
-      padding: 1.35rem;
+      min-block-size: 260px;
+      padding: 1.25rem;
       display: flex;
       align-items: flex-end;
       border: 1px solid var(--line-dark);
-      background:
-        radial-gradient(circle at 68% 36%, rgba(255, 226, 174, 0.5) 0%, rgba(170, 66, 30, 0.28) 38%, transparent 68%),
-        linear-gradient(175deg, #271133 0%, #9E3E1C 62%, #18100C 100%);
+      background: var(--bg-obsidian);
     }
 
-    .strip-slot--dark {
-      background:
-        radial-gradient(circle at 35% 32%, rgba(234, 193, 132, 0.36) 0%, transparent 55%),
-        linear-gradient(175deg, #150B1D 0%, #4D2144 52%, #18100C 100%);
+    .strip-slot::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 42%, rgba(17, 9, 21, 0.84) 100%);
+      pointer-events: none;
+      z-index: 1;
     }
 
     .strip-slot-meta {
       position: relative;
       z-index: 2;
-      padding: 0.85rem 1.05rem;
-      border: 1px dashed var(--line-gold-strong);
+      padding: 0.8rem 1rem;
+      border: 1px solid var(--line-gold);
       border-radius: var(--radius-sm);
-      background: rgba(17, 9, 21, 0.76);
+      background: rgba(17, 9, 21, 0.68);
+      backdrop-filter: blur(6px);
       color: var(--ink-light);
       inline-size: 100%;
     }
@@ -877,35 +857,23 @@
           </div>
         </div>
 
-        <!-- PLACEHOLDER: Replace .cinema-stage inner content with <video autoplay muted loop playsinline width="1920" height="1080" poster="..."> -->
-        <div class="cinema-stage" role="region" aria-label="Hero sunset film placeholder">
-          <svg class="cinema-dunes" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M0 118 Q 300 58, 620 112 T 1200 84 L 1200 220 L 0 220 Z" fill="#4B2246" fill-opacity="0.72"/>
-            <path d="M0 156 Q 380 110, 760 148 T 1200 128 L 1200 220 L 0 220 Z" fill="#6D2A19" fill-opacity="0.86"/>
-            <g fill="#1E0E0A" transform="translate(830 82) scale(0.75)">
-              <circle cx="24" cy="14" r="7"/>
-              <path d="M15 24 L33 24 L37 64 L39 98 L11 98 L13 60 L2 47 L6 43 L15 51 Z"/>
-              <path d="M1 38 L9 34 L13 42 L3 44 Z"/>
-            </g>
-            <path d="M0 184 Q 420 148, 860 178 T 1200 164 L 1200 220 L 0 220 Z" fill="#18100C"/>
-          </svg>
+        <!-- 16:9 Ambient Desert Cinema Film -->
+        <div class="cinema-stage" role="region" aria-label="Dubai desert twilight sunset and falconer film">
+          <video class="cinema-video" id="hero-film" autoplay muted loop playsinline width="1152" height="648" poster="assets/hero-sunset-dunes.jpg" aria-label="Falconer standing on golden Dubai dune crest as sunset fades into twilight">
+            <source src="assets/hero-falconer-film.mp4" type="video/mp4">
+          </video>
+          <div class="cinema-scrim" aria-hidden="true"></div>
 
           <div class="cinema-top-bar">
-            <span>Film Stage 01 · Sunset Dunes &amp; Falconer</span>
+            <span>Dubai Desert · Twilight Palette</span>
             <span>Peak Season: Dec to Feb</span>
           </div>
 
-          <div class="cinema-center">
-            <span class="play-ring" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-            </span>
-            <div class="cinema-slot-title">Hero Cinema Video Placeholder</div>
-            <p class="cinema-slot-sub">Drop Daria's sunset desert film (.mp4) or still here</p>
-          </div>
-
           <div class="cinema-bottom-bar">
-            <span>Dubai Desert · Twilight Palette</span>
-            <span>16:9 Ambient Loop Slot</span>
+            <span class="cinema-caption">Sunset Over Golden Dunes · @desert_magic_uae</span>
+            <button type="button" class="cinema-toggle" id="film-toggle" aria-pressed="false" aria-label="Pause background cinema loop">
+              <span id="film-toggle-label">Pause Film</span>
+            </button>
           </div>
         </div>
       </div>
@@ -927,18 +895,15 @@
         <div class="reel-grid">
           <!-- CARD 1: GROUP SAFARI -->
           <article class="reel-card">
-            <!-- PLACEHOLDER: Drop Daria's vertical 9:16 or 4:5 Group Safari reel/photo here -->
-            <div class="reel-frame reel-frame--group">
-              <svg class="reel-dunes" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 90 Q 130 45, 270 86 T 400 72 L 400 180 L 0 180 Z" fill="#3B1C42" fill-opacity="0.72"/>
-                <path d="M0 132 Q 180 98, 400 126 L 400 180 L 0 180 Z" fill="#18100C"/>
-              </svg>
-              <span class="reel-pill">Reel Slot 01 · 4:5 / 9:16</span>
-              <div class="reel-slot-box">
-                <strong>Group Safari Clip</strong>
-                Insert Daria's video or photo
+            <div class="reel-frame">
+              <video class="reel-video" autoplay muted loop playsinline width="640" height="800" poster="assets/safari-group-dunes.jpg" aria-label="Dark 4x4 SUV gliding across golden dunes in Dubai sunset">
+                <source src="assets/group-safari-reel.mp4" type="video/mp4">
+              </video>
+              <span class="reel-pill">Boutique 4x4 · Dunes</span>
+              <div class="reel-caption-bar">
+                <span>Golden Ridge Drive</span>
+                <span>01</span>
               </div>
-              <span aria-hidden="true"></span>
             </div>
 
             <header class="reel-header">
@@ -959,18 +924,15 @@
 
           <!-- CARD 2: PRIVATE SAFARI -->
           <article class="reel-card">
-            <!-- PLACEHOLDER: Drop Daria's vertical 9:16 or 4:5 Private Safari reel/photo here -->
-            <div class="reel-frame reel-frame--private">
-              <svg class="reel-dunes" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 100 Q 150 54, 300 92 L 400 78 L 400 180 L 0 180 Z" fill="#5B241A" fill-opacity="0.76"/>
-                <path d="M0 135 Q 210 104, 400 130 L 400 180 L 0 180 Z" fill="#18100C"/>
-              </svg>
-              <span class="reel-pill">Reel Slot 02 · 4:5 / 9:16</span>
-              <div class="reel-slot-box">
-                <strong>Private 4x4 Clip</strong>
-                Insert Daria's video or photo
+            <div class="reel-frame">
+              <video class="reel-video" autoplay muted loop playsinline width="640" height="800" poster="assets/safari-private-sunset.jpg" aria-label="Private dune overlook with brass lantern and distant camel caravan">
+                <source src="assets/private-safari-reel.mp4" type="video/mp4">
+              </video>
+              <span class="reel-pill">Private Crest · Lanterns</span>
+              <div class="reel-caption-bar">
+                <span>Secluded Horizon</span>
+                <span>02</span>
               </div>
-              <span aria-hidden="true"></span>
             </div>
 
             <header class="reel-header">
@@ -991,18 +953,15 @@
 
           <!-- CARD 3: SUNSET EXPERIENCE -->
           <article class="reel-card">
-            <!-- PLACEHOLDER: Drop Daria's vertical 9:16 or 4:5 Sunset & Falcon reel/photo here -->
-            <div class="reel-frame reel-frame--sunset">
-              <svg class="reel-dunes" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 94 Q 140 50, 260 90 T 400 74 L 400 180 L 0 180 Z" fill="#3B1C42" fill-opacity="0.74"/>
-                <path d="M0 132 Q 190 98, 400 124 L 400 180 L 0 180 Z" fill="#18100C"/>
-              </svg>
-              <span class="reel-pill">Reel Slot 03 · 4:5 / 9:16</span>
-              <div class="reel-slot-box">
-                <strong>Sunset &amp; Falcon Clip</strong>
-                Insert Daria's video or photo
+            <div class="reel-frame">
+              <video class="reel-video" autoplay muted loop playsinline width="640" height="800" poster="assets/sunset-camels-vertical.jpg" aria-label="Camels walking slowly along curved desert crest before setting sun">
+                <source src="assets/camels-sunset-reel.mp4" type="video/mp4">
+              </video>
+              <span class="reel-pill">Golden Hour · Camels</span>
+              <div class="reel-caption-bar">
+                <span>Twilight Ridge</span>
+                <span>03</span>
               </div>
-              <span aria-hidden="true"></span>
             </div>
 
             <header class="reel-header">
@@ -1072,19 +1031,23 @@
         </div>
 
         <div class="exp-film-strip">
-          <!-- PLACEHOLDER: Replace with Daria's horizontal sunset dunes / camel caravan film -->
           <div class="strip-slot">
+            <video class="strip-video" autoplay muted loop playsinline width="1024" height="576" poster="assets/safari-evening-camp.jpg" aria-label="Lantern-lit quiet desert camp under twilight stars">
+              <source src="assets/evening-camp-film.mp4" type="video/mp4">
+            </video>
             <div class="strip-slot-meta">
-              <div class="strip-slot-tag">Gallery Video / Photo Placeholder</div>
-              <div class="strip-slot-name">Dune Crossing &amp; Camel Silhouettes</div>
+              <div class="strip-slot-tag">Evening Camp Film · Firelight &amp; Lanterns</div>
+              <div class="strip-slot-name">Starlit Arabian Sanctuary</div>
             </div>
           </div>
 
-          <!-- PLACEHOLDER: Replace with Daria's evening lantern camp clip or portrait -->
-          <div class="strip-slot strip-slot--dark">
+          <div class="strip-slot">
+            <video class="strip-video" autoplay muted loop playsinline width="640" height="800" poster="assets/falconer-dusk-vertical.jpg" aria-label="Emirati falconer silhouetted against burnt-orange desert sunset">
+              <source src="assets/falconer-dusk-reel.mp4" type="video/mp4">
+            </video>
             <div class="strip-slot-meta">
-              <div class="strip-slot-tag">Camp Atmosphere Placeholder</div>
-              <div class="strip-slot-name">Evening Camp &amp; Tea Light</div>
+              <div class="strip-slot-tag">Dusk Portrait · Falconry</div>
+              <div class="strip-slot-name">Stillness on the Crest</div>
             </div>
           </div>
         </div>
@@ -1131,5 +1094,37 @@
       <span>WhatsApp to Book Desert Safari</span>
     </a>
   </div>
+  <script>
+    (function () {
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var videos = document.querySelectorAll('video[autoplay]');
+      var heroFilm = document.getElementById('hero-film');
+      var toggle = document.getElementById('film-toggle');
+      var label = document.getElementById('film-toggle-label');
+      if (reduced) {
+        videos.forEach(function (v) { v.pause(); });
+        if (toggle && label) {
+          toggle.setAttribute('aria-pressed', 'true');
+          toggle.setAttribute('aria-label', 'Play background cinema loop');
+          label.textContent = 'Play Film';
+        }
+      }
+      if (toggle && heroFilm && label) {
+        toggle.addEventListener('click', function () {
+          if (heroFilm.paused) {
+            heroFilm.play();
+            toggle.setAttribute('aria-pressed', 'false');
+            toggle.setAttribute('aria-label', 'Pause background cinema loop');
+            label.textContent = 'Pause Film';
+          } else {
+            heroFilm.pause();
+            toggle.setAttribute('aria-pressed', 'true');
+            toggle.setAttribute('aria-label', 'Play background cinema loop');
+            label.textContent = 'Play Film';
+          }
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
