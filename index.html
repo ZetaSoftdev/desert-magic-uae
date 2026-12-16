@@ -3,32 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Desert Magic UAE — Website Concepts Showcase for Daria</title>
-  <meta name="description" content="Compare all three Desert Magic UAE landing page concepts crafted for @desert_magic_uae in Dubai.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23F4DFCA' stroke='%239C6B43' stroke-width='2'/%3E%3Ccircle cx='38' cy='23' r='7' fill='%23E7CEB2' stroke='%239C6B43' stroke-width='1.5'/%3E%3Cpath d='M8 42 Q24 31 38 39 T56 36 L56 50 L8 50 Z' fill='%239C6B43'/%3E%3Cpath d='M8 46 Q28 38 56 44 L56 54 L8 54 Z' fill='%233B281B'/%3E%3C/svg%3E">
+  <title>Desert Magic UAE: Concept 1, Concept 2, Concept 3</title>
+  <meta name="description" content="Select Concept 1, Concept 2, or Concept 3 to preview Desert Magic UAE.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23F4DFCA' stroke='%239C6B43' stroke-width='2'/%3E%3Cpath d='M8 42 Q24 31 38 39 T56 36 L56 50 L8 50 Z' fill='%239C6B43'/%3E%3Cpath d='M8 46 Q28 38 56 44 L56 54 L8 54 Z' fill='%233B281B'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --sand-alabaster: #FAF5EE;
-      --sand-champagne: #F1E6D6;
-      --sand-cream: #FFFDF9;
-      --sand-border: #E5D4BF;
-      --sand-border-strong: #CEB393;
-      --ochre-deep: #96643D;
-      --gold-dune: #E7CEB2;
-      --gold-pale: #F4DFCA;
-      --ink-espresso: #2C1E15;
-      --ink-taupe: #66503F;
-      --whatsapp: #237A53;
-      --whatsapp-hover: #1B6141;
-
-      --font-serif: "Cormorant Garamond", Georgia, serif;
+      --sand-bg: #FAF5EE;
+      --sand-card: #FFFDF9;
+      --sand-pill: #E7CEB2;
+      --sand-pill-hover: #DBBA97;
+      --sand-border: #DFCBB5;
+      --ochre: #96643D;
+      --ink: #2C1E15;
+      --muted: #66503F;
       --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --max-w: 1180px;
-      --radius-md: 16px;
-      --radius-sm: 10px;
     }
 
     *, *::before, *::after {
@@ -42,506 +33,153 @@
     }
 
     body {
+      min-block-size: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1rem;
       font-family: var(--font-sans);
-      font-size: 1rem;
-      line-height: 1.6;
-      color: var(--ink-espresso);
-      background:
-        radial-gradient(ellipse at 50% -10%, rgba(219, 186, 151, 0.24) 0%, transparent 55%),
-        var(--sand-alabaster);
+      background: var(--sand-bg);
+      color: var(--ink);
       -webkit-font-smoothing: antialiased;
       overflow-x: clip;
     }
 
-    img, video, svg {
-      display: block;
-      max-inline-size: 100%;
+    .selector-wrap {
+      width: min(100%, 900px);
+      display: grid;
+      gap: 1.5rem;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    :focus-visible {
-      outline: 2px solid var(--ochre-deep);
-      outline-offset: 3px;
-    }
-
-    .container {
-      width: min(100% - 2rem, var(--max-w));
-      margin-inline: auto;
-    }
-
-    /* Header */
-    .site-header {
-      background: rgba(250, 244, 234, 0.92);
-      backdrop-filter: blur(12px);
-      border-block-end: 1px solid var(--sand-border);
-      position: sticky;
-      inset-block-start: 0;
-      z-index: 40;
-    }
-
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.75rem 1.25rem;
-      min-block-size: 68px;
-      padding-block: 0.5rem;
-    }
-
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 0.65rem;
-    }
-
-    .brand-name {
-      font-family: var(--font-serif);
-      font-size: 1.45rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ink-espresso);
-    }
-
-    .brand-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--ochre-deep);
-    }
-
-    .ig-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.45rem 0.95rem;
-      border-radius: 999px;
-      border: 1px solid var(--sand-border-strong);
-      background: var(--sand-cream);
-      font-size: 0.8125rem;
-      font-weight: 600;
-      color: var(--ink-espresso);
-    }
-
-    .ig-pill:hover {
-      background: var(--sand-champagne);
-      border-color: var(--ochre-deep);
-    }
-
-    /* Hero Intro */
-    .intro {
-      padding-block: clamp(2.75rem, 6vw, 4.25rem) clamp(2rem, 4vw, 3rem);
+    .selector-note {
       text-align: center;
-      max-inline-size: 46rem;
-      margin-inline: auto;
-    }
-
-    .eyebrow {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--ochre-deep);
-      margin-block-end: 0.65rem;
-    }
-
-    .intro-h1 {
-      font-family: var(--font-serif);
-      font-size: clamp(2.25rem, 1.45rem + 3vw, 3.8rem);
-      font-weight: 700;
-      line-height: 1.08;
-      color: var(--ink-espresso);
-    }
-
-    .intro-h1 em {
-      display: block;
-      font-style: italic;
-      font-weight: 500;
-      color: var(--ochre-deep);
-    }
-
-    .intro-sub {
-      margin-block-start: 1rem;
-      font-size: clamp(0.98rem, 0.92rem + 0.25vw, 1.08rem);
-      color: var(--ink-taupe);
-    }
-
-    /* 3-Concept Grid with Subgrid Alignment */
-    .concepts-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.65rem;
-      padding-block-end: clamp(3rem, 6vw, 4.5rem);
-    }
-
-    @media (min-width: 900px) {
-      .concepts-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-
-    .concept-card {
-      display: grid;
-      grid-row: span 4;
-      grid-template-rows: auto auto 1fr auto;
-      grid-template-rows: subgrid;
-      gap: 0;
-      background: var(--sand-cream);
-      border: 1px solid var(--sand-border);
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      box-shadow: 0 12px 32px rgba(84, 54, 28, 0.07);
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
-    }
-
-    @media (prefers-reduced-motion: no-preference) {
-      .concept-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 20px 44px rgba(84, 54, 28, 0.13);
-        border-color: var(--ochre-deep);
-      }
-    }
-
-    .card-preview {
-      position: relative;
-      aspect-ratio: 16 / 10;
-      overflow: hidden;
-      display: flex;
-      align-items: flex-start;
-      padding: 0.9rem;
-      border-block-end: 1px solid var(--sand-border);
-      background: var(--sand-champagne);
-    }
-
-    .card-preview video,
-    .card-preview img {
-      position: absolute;
-      inset: 0;
-      inline-size: 100%;
-      block-size: 100%;
-      object-fit: cover;
-      object-position: center 58%;
-    }
-
-    .card-preview::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(43, 29, 18, 0.35) 0%, transparent 45%, rgba(43, 29, 18, 0.22) 100%);
-      pointer-events: none;
-    }
-
-    .concept-badge {
-      position: relative;
-      z-index: 2;
-      padding: 0.32rem 0.78rem;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 253, 249, 0.5);
-      background: rgba(43, 29, 18, 0.62);
-      backdrop-filter: blur(6px);
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--gold-pale);
-    }
-
-    .card-head {
-      padding: 1.4rem 1.4rem 0.5rem;
-    }
-
-    .card-label {
-      font-size: 0.72rem;
+      font-size: 0.8rem;
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--ochre-deep);
-      margin-block-end: 0.35rem;
+      color: var(--ochre);
     }
 
-    .card-title {
-      font-family: var(--font-serif);
-      font-size: 1.75rem;
-      line-height: 1.15;
-      color: var(--ink-espresso);
-    }
-
-    .card-body {
-      padding: 0 1.4rem 1.25rem;
+    .concept-list {
       display: grid;
-      gap: 0.9rem;
-      align-content: start;
-      color: var(--ink-taupe);
-      font-size: 0.94rem;
+      grid-template-columns: 1fr;
+      gap: 1rem;
     }
 
-    .feature-list {
-      list-style: none;
-      display: grid;
-      gap: 0.4rem;
-      font-size: 0.86rem;
-      color: var(--ink-espresso);
+    @media (min-width: 760px) {
+      .concept-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.25rem;
+      }
     }
 
-    .feature-list li {
+    .concept-link {
       display: flex;
       align-items: center;
-      gap: 0.5rem;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.45rem 1.35rem;
+      background: var(--sand-card);
+      border: 1.5px solid var(--sand-border);
+      border-radius: 16px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 10px 28px rgba(44, 30, 21, 0.06);
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
     }
 
-    .feature-dot {
-      inline-size: 6px;
-      block-size: 6px;
-      border-radius: 50%;
-      background: var(--ochre-deep);
-      flex-shrink: 0;
+    @media (min-width: 760px) {
+      .concept-link {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: space-between;
+        min-block-size: 210px;
+        padding: 1.75rem 1.5rem;
+      }
     }
 
-    .card-footer {
-      padding: 0 1.4rem 1.4rem;
+    .concept-link:hover,
+    .concept-link:focus-visible {
+      border-color: var(--ochre);
+      box-shadow: 0 16px 36px rgba(44, 30, 21, 0.12);
+      transform: translateY(-2px);
+      outline: none;
     }
 
-    .btn {
+    .concept-meta {
+      display: grid;
+      gap: 0.3rem;
+    }
+
+    .concept-name {
+      font-size: clamp(1.55rem, 1.3rem + 0.9vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .concept-sub {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .concept-go {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.5rem;
-      inline-size: 100%;
-      min-block-size: 48px;
-      padding: 0.78rem 1.4rem;
+      min-block-size: 42px;
+      padding: 0.55rem 1.05rem;
       border-radius: 999px;
+      background: var(--sand-pill);
+      color: var(--ink);
+      font-size: 0.875rem;
       font-weight: 700;
-      font-size: 0.9375rem;
-      transition: transform 0.18s ease, background-color 0.18s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color 0.18s ease;
     }
 
-    .btn-primary {
-      background: var(--ink-espresso);
-      color: #FFFDF9;
+    @media (min-width: 760px) {
+      .concept-go {
+        inline-size: 100%;
+      }
     }
 
-    .btn-primary:hover {
-      background: var(--ochre-deep);
-    }
-
-    .btn-whatsapp {
-      background: var(--whatsapp);
-      color: #FFFFFF;
-      inline-size: auto;
-    }
-
-    .btn-whatsapp:hover {
-      background: var(--whatsapp-hover);
-    }
-
-    /* Bottom Selection Note */
-    .note-band {
-      background: var(--sand-champagne);
-      border-block: 1px solid var(--sand-border);
-      padding-block: clamp(2.25rem, 5vw, 3.25rem);
-      text-align: center;
-    }
-
-    .note-box {
-      max-inline-size: 42rem;
-      margin-inline: auto;
-      display: grid;
-      gap: 1rem;
-      justify-items: center;
-    }
-
-    .note-title {
-      font-family: var(--font-serif);
-      font-size: clamp(1.65rem, 1.35rem + 1.2vw, 2.25rem);
-      color: var(--ink-espresso);
-    }
-
-    .note-copy {
-      font-size: 0.95rem;
-      color: var(--ink-taupe);
-    }
-
-    .site-footer {
-      padding-block: 1.75rem;
-      font-size: 0.84rem;
-      color: var(--ink-taupe);
-      background: var(--sand-alabaster);
-    }
-
-    .footer-flex {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.75rem 1.25rem;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1.25rem;
-      font-weight: 600;
-      color: var(--ink-espresso);
+    .concept-link:hover .concept-go {
+      background: var(--sand-pill-hover);
     }
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <span class="brand-name">Desert Magic</span>
-        <span class="brand-tag">Client Preview Hub</span>
-      </div>
+  <main class="selector-wrap" aria-label="Concept selector">
+    <p class="selector-note">Desert Magic UAE: Select Concept</p>
 
-      <a href="https://www.instagram.com/desert_magic_uae" class="ig-pill" target="_blank" rel="noopener">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
-        <span>@desert_magic_uae</span>
+    <div class="concept-list">
+      <a class="concept-link" href="concept-1-sunset.html">
+        <div class="concept-meta">
+          <span class="concept-name">Concept 1</span>
+          <span class="concept-sub">Sunset Dunes</span>
+        </div>
+        <span class="concept-go">View &rarr;</span>
+      </a>
+
+      <a class="concept-link" href="concept-2-video.html">
+        <div class="concept-meta">
+          <span class="concept-name">Concept 2</span>
+          <span class="concept-sub">Warm Sand Video</span>
+        </div>
+        <span class="concept-go">View &rarr;</span>
+      </a>
+
+      <a class="concept-link" href="concept-3-classic.html">
+        <div class="concept-meta">
+          <span class="concept-name">Concept 3</span>
+          <span class="concept-sub">Classic Layout</span>
+        </div>
+        <span class="concept-go">View &rarr;</span>
       </a>
     </div>
-  </header>
-
-  <main>
-    <section class="container intro">
-      <p class="eyebrow">Desert Magic UAE · Curated for Daria</p>
-      <h1 class="intro-h1">
-        Three Website Concepts
-        <em>Choose the look that feels right.</em>
-      </h1>
-      <p class="intro-sub">
-        Open each full preview below on phone or desktop. All three link directly to WhatsApp +971 56 223 6301, highlight Peak Season (December to February), and keep rates private for WhatsApp inquiries.
-      </p>
-    </section>
-
-    <section class="container" aria-label="Website concepts">
-      <div class="concepts-grid">
-        <!-- CONCEPT 1 -->
-        <article class="concept-card">
-          <div class="card-preview">
-            <video autoplay muted loop playsinline width="1152" height="648" poster="assets/hero-sunset-dunes.jpg" aria-label="Concept 1 sunset falconer dusk dunes preview">
-              <source src="assets/hero-falconer-film.mp4" type="video/mp4">
-            </video>
-            <span class="concept-badge">Concept 01 · Sunset Dusk</span>
-          </div>
-
-          <header class="card-head">
-            <p class="card-label">Atmospheric Twilight Horizon</p>
-            <h2 class="card-title">Sunset Dunes Edition</h2>
-          </header>
-
-          <div class="card-body">
-            <p>
-              Deep twilight purple-to-burnt-orange horizon glow with camel and falconer dune silhouettes beside a vertical hero video frame.
-            </p>
-            <ul class="feature-list">
-              <li><span class="feature-dot" aria-hidden="true"></span>Deep dusk purple, amber, and warm sand palette</li>
-              <li><span class="feature-dot" aria-hidden="true"></span>Three aligned Safari cards + 4-step Experience</li>
-              <li><span class="feature-dot" aria-hidden="true"></span>Calm editorial serif typography</li>
-            </ul>
-          </div>
-
-          <footer class="card-footer">
-            <a href="concept-1-sunset.html" class="btn btn-primary">Open Concept 01</a>
-          </footer>
-        </article>
-
-        <!-- CONCEPT 2 -->
-        <article class="concept-card">
-          <div class="card-preview">
-            <video autoplay muted loop playsinline width="1152" height="648" poster="assets/hero-warm-sand.jpg" aria-label="Concept 2 warm sand full-bleed background video preview">
-              <source src="assets/warm-sand-hero-film.mp4" type="video/mp4">
-            </video>
-            <span class="concept-badge">Concept 02 · Warm Sand Film</span>
-          </div>
-
-          <header class="card-head">
-            <p class="card-label">Full-Bleed Background Video</p>
-            <h2 class="card-title">Warm Sand Edition</h2>
-          </header>
-
-          <div class="card-body">
-            <p>
-              Light warm sand and cream tones with flowing sunlit desert dunes playing full-bleed across the hero and evening camp banner.
-            </p>
-            <ul class="feature-list">
-              <li><span class="feature-dot" aria-hidden="true"></span>True full-bleed background video hero &amp; banner</li>
-              <li><span class="feature-dot" aria-hidden="true"></span>Soft alabaster, champagne sand, and espresso ink</li>
-              <li><span class="feature-dot" aria-hidden="true"></span>Three moving 4:5 vertical Safari video cards</li>
-            </ul>
-          </div>
-
-          <footer class="card-footer">
-            <a href="concept-2-video.html" class="btn btn-primary">Open Concept 02</a>
-          </footer>
-        </article>
-
-        <!-- CONCEPT 3 -->
-        <article class="concept-card">
-          <div class="card-preview">
-            <img src="assets/safari-group-dunes.jpg" width="720" height="960" alt="Concept 3 classic travel agency layout safari dunes preview">
-            <span class="concept-badge">Concept 03 · Classic Agency</span>
-          </div>
-
-          <header class="card-head">
-            <p class="card-label">Structured Booking Flow</p>
-            <h2 class="card-title">Classic Travel Layout</h2>
-          </header>
-
-          <div class="card-body">
-            <p>
-              Clean white sticky navigation bar, contact bar, and full-bleed hero featuring a quick interactive Safari inquiry form and trust badges.
-            </p>
-            <ul class="feature-list">
-              <li><span class="feature-dot" aria-hidden="true"></span>Quick 3-tab Safari date widget inside the hero</li>
-              <li><span class="feature-dot" aria-hidden="true"></span>Trust badges, 4-chapter grid, and native FAQ</li>
-              <li><span class="feature-dot" aria-hidden="true"></span>Multi-column travel agency footer &amp; menu drawer</li>
-            </ul>
-          </div>
-
-          <footer class="card-footer">
-            <a href="concept-3-classic.html" class="btn btn-primary">Open Concept 03</a>
-          </footer>
-        </article>
-      </div>
-    </section>
-
-    <section class="note-band">
-      <div class="container note-box">
-        <h2 class="note-title">Ready to pick a direction?</h2>
-        <p class="note-copy">
-          Open all three previews on your phone first, then tell us whether you prefer Concept 1, Concept 2, Concept 3, or parts combined into one final launch version.
-        </p>
-        <a href="https://wa.me/971562236301?text=Hi%20Desert%20Magic%2C%20I%20want%20to%20book%20a%20desert%20safari" class="btn btn-whatsapp" target="_blank" rel="noopener">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-          <span>WhatsApp +971 56 223 6301</span>
-        </a>
-      </div>
-    </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-flex">
-      <span>Desert Magic UAE · Hosted by Daria · Dubai, UAE</span>
-      <div class="footer-links">
-        <a href="concept-1-sunset.html">Concept 01</a>
-        <a href="concept-2-video.html">Concept 02</a>
-        <a href="concept-3-classic.html">Concept 03</a>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.querySelectorAll('video[autoplay]').forEach(function (v) {
-        v.removeAttribute('autoplay');
-        v.pause();
-      });
-    }
-  </script>
 </body>
 </html>
